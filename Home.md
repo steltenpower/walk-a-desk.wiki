@@ -13,3 +13,5 @@ What next?
 * instead of the broom somewhat blocking one hand, the projector+cam will be hung on curve going overhead attached to frame on back
 * construction can also be put on edge of table, and beamer and webcam can be rotated towards wall.
 * more sensors can be added
+* Add a no-hands-portable chair like https://www.lexbyastride.com/
+* https://lampix.com/ might be part of this, or at least provide inspiration
